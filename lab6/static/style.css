@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;background:#eef5f1;color:#17233b;font:17px/1.5 "Segoe UI",sans-serif}
+main{width:min(780px,94%);margin:5vh auto}
+header,form{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{margin-bottom:20px}
+h1{font-size:clamp(23px,4vw,32px);line-height:1.2;margin:0 auto 0 0}
+button,input,textarea,select{font:inherit;border:1px solid #cbd4df;border-radius:12px;padding:10px 15px;background:white;color:inherit}
+button{cursor:pointer;font-weight:600}
+button:disabled{opacity:.55;cursor:wait}
+button[type=submit]{background:#106554;color:white;border:0}
+form{margin:14px 0}
+textarea{flex:1;min-width:200px;resize:vertical}
+#chat{height:57vh;overflow:auto;background:white;border-radius:20px;padding:18px;border:1px solid #dfe5ed}
+article{white-space:pre-wrap;overflow-wrap:anywhere;width:fit-content;max-width:90%;padding:12px 18px;margin:6px 0 16px;border-radius:16px;background:#e8f3ed}
+.user{margin-left:auto;background:#106554;color:white}
+article b{display:block;font-size:13px;margin-bottom:3px}
+#status{color:#485879;min-height:26px}
+@media(max-width:540px){form button{width:100%}#chat{height:48vh}}

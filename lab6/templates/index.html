@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чат с историей</title>
+<link rel="stylesheet" href="/static/style.css">
+<main>
+<header><img width="46" height="46" alt="" src="/static/logo.png">
+<h1>Чат с историей</h1><button id="clear">Очистить историю</button></header>
+<section id="chat" aria-live="polite" aria-label="История диалога">
+{% for pair in pairs %}
+<article class="user"><b>Вы</b>{{ pair.question }}</article>
+<article><b>Помощник</b>{{ pair.answer }}</article>
+{% endfor %}
+</section>
+<form>
+<textarea rows="2" required maxlength="2000" placeholder="Напишите сообщение…" aria-label="Сообщение"></textarea>
+<button type="submit">Отправить</button>
+</form>
+<div id="status" role="status">История сохраняется в SQLite.</div>
+</main>
+<script src="/static/script.js"></script>
+</html>
