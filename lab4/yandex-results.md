@@ -1,6 +1,6 @@
 # Лабораторная работа № 4 · Маркетинговое описание
 
-Сервис: YandexGPT Playground. Модель: gpt://b1gt13dligc530mkrgvp/aliceai-llm/latest
+Сервис: YandexGPT Playground. Модель: gpt://b1gt13dligc530mkrgvp/yandexgpt-5-pro/latest
 
 ## Исходные данные
 
